@@ -1,0 +1,151 @@
+.st-logo{
+  width: 180px !important;
+}
+
+/* ===== Top Header ===== */
+.top-header {
+  font-size: 0.9rem;
+  background-color: var(--primary-color);
+}
+
+/* ===== Navbar ===== */
+.smart-navbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1030 !important;
+  border-bottom: 1px solid #eee !important;
+  transition: all 0.3s ease !important;
+}
+
+/* ===== Megamenu ===== */
+.smart-megamenu-parent {
+  position: relative;
+}
+.smart-megamenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 280px;
+  /* width: max-content; */
+  /* background: var(--primary-gradient); */
+  border-top: 3px solid #0d55a3;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px !important;
+  display: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+   z-index: 2000;
+  border-radius: 15px;
+}
+.smart-megamenu-parent:hover .smart-megamenu {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+}
+
+.smart-megamenu ul li:hover{
+  background-color: #dfe4f1;
+  border-radius: 8px;
+}
+/* ===== Sidebar ===== */
+.smart-sidebar {
+  position: fixed;
+  top: 0;
+  left: -280px;
+  width: 280px;
+  height: 100vh;
+  background: #fff;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 2000;
+  transition: all 0.3s ease;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.smart-sidebar.open {
+  left: 0;
+}
+.sidebar-header {
+  background: #f8f9fa;
+}
+.sidebar-body ul li {
+  padding: 14px 20px;
+  border-bottom: 1px solid #f1f1f1;
+  cursor: pointer;
+  color: #333;
+  transition: all 0.3s ease;
+}
+.sidebar-body ul li:hover {
+  background: #f8f9fa;
+  color: var(--primary-color);
+}
+
+/* ===== Submenu ===== */
+.submenu-body {
+  position: absolute;
+  top: 60px;
+  left: 100%;
+  width: 280px;
+  height: 100%;
+  background: #fff;
+  border-left: 1px solid #eee;
+  transition: all 0.4s ease;
+  overflow-y: auto;
+  overflow-x: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+.submenu-body.show {
+  left: 0;
+  opacity: 1;
+  pointer-events: all;
+}
+.sidebar-body.hide {
+  transform: translateX(-100%);
+}
+
+/* ===== Overlay ===== */
+.smart-sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 1999;
+}
+.smart-sidebar-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ===== Collapse Arrow ===== */
+.transition {
+  transition: transform 0.3s ease;
+}
+.rotate {
+  transform: rotate(180deg);
+}
+
+.nav-link{
+  padding: 0px 8px !important;
+  font-size: 15px !important;
+}
+
+.st-ul-li{
+  line-height: 32px;
+}
+/* a:hover{
+  color: va;
+} */
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .smart-megamenu {
+    display: none !important;
+  }
+  .navbar .collapse {
+    display: none !important;
+  }
+  .smart-sidebar {
+    width: 280px;
+  }
+}

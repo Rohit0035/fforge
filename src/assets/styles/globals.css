@@ -1,0 +1,433 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/*--------------------------------------
+  Root Variables - FORGE360
+---------------------------------------*/
+:root {
+  /* Primary Brand Colors */
+  --primary-color: #071D49;
+  --secondary-color: #0878E8;
+
+  --success-color: #20C957;
+  --danger-color: #DC3545;
+  --warning-color: #70D900;
+  --info-color: #08A6B9;
+
+  --light-color: #F4F8FC;
+  --dark-color: #14233D;
+
+  /* Typography */
+  --font-family-base: 'Inter', sans-serif;
+  --font-family-heading: 'Space Grotesk', sans-serif;
+
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --section-padding: 80px;
+
+  /* Forge360 Brand Colors */
+  --brand-navy: #071D49;
+  --brand-blue: #0878E8;
+  --brand-cyan: #08A6B9;
+  --brand-green: #20C957;
+  --brand-lime: #70D900;
+  --brand-white: #FFFFFF;
+  --brand-dark-grey: #4B5563;
+
+  /* Gradients */
+  --brand-gradient: linear-gradient(
+    110deg,
+    #0878E8 0%,
+    #08A6B9 50%,
+    #20C957 100%
+  );
+
+  --brand-gradient-reverse: linear-gradient(
+    110deg,
+    #20C957 0%,
+    #08A6B9 50%,
+    #0878E8 100%
+  );
+
+  --brand-gradient-dark: linear-gradient(
+    135deg,
+    #071D49,
+    #0878E8
+  );
+
+  --border-color: #E3EAF2;
+}
+
+/*--------------------------------------
+  Global Reset
+---------------------------------------*/
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*--------------------------------------
+  Body
+---------------------------------------*/
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body) !important;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--dark-color);
+  background-color: var(--brand-white);
+}
+
+/*--------------------------------------
+  Headings
+---------------------------------------*/
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading) !important;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1.25;
+  color: var(--primary-color);
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 2.5rem;
+}
+
+h3 {
+  font-size: 1.875rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+}
+
+h5 {
+  font-size: 1.25rem;
+}
+
+h6 {
+  font-size: 1rem;
+}
+
+/*--------------------------------------
+  Paragraphs
+---------------------------------------*/
+p {
+  margin-bottom: 1rem;
+  color: #64748B;
+  font-family: var(--font-body);
+}
+
+/*--------------------------------------
+  Links
+---------------------------------------*/
+a {
+  color: var(--primary-color);
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: var(--brand-blue);
+}
+
+/*--------------------------------------
+  Buttons
+---------------------------------------*/
+button,
+.btn {
+  font-family: var(--font-family-base);
+  font-weight: 600;
+  padding: 0.65rem 1.4rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--brand-gradient);
+  border-color: transparent;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--brand-navy);
+  border-color: var(--brand-navy);
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: var(--brand-navy);
+  border-color: var(--brand-navy);
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: var(--brand-gradient);
+  border-color: transparent;
+  color: #fff;
+}
+
+/*--------------------------------------
+  Sections
+---------------------------------------*/
+section {
+  padding: var(--section-padding) 0;
+}
+
+/*--------------------------------------
+  Images
+---------------------------------------*/
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*--------------------------------------
+  Containers
+---------------------------------------*/
+.container {
+  max-width: 1240px !important;
+}
+
+/*--------------------------------------
+  Brand Utility Classes
+---------------------------------------*/
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.text-secondary {
+  color: var(--brand-dark-grey) !important;
+}
+
+.text-st {
+  color: var(--brand-green) !important;
+}
+
+.text-brand-green {
+  color: var(--brand-green) !important;
+}
+
+.text-brand-lime {
+  color: var(--brand-lime) !important;
+}
+
+.text-brand-gradient {
+  background: var(--brand-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+  color: #fff;
+}
+
+.bg-secondary {
+  background: var(--brand-gradient) !important;
+  color: #fff;
+}
+
+.bg-danger {
+  background-color: var(--primary-color) !important;
+}
+
+.bg-brand-gradient {
+  background: var(--brand-gradient) !important;
+  color: #fff;
+}
+
+.btn-danger {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: #fff !important;
+}
+
+.btn-danger:hover {
+  background: var(--brand-gradient) !important;
+  border-color: transparent !important;
+  color: #fff !important;
+}
+
+/*--------------------------------------
+  Swiper Navigation
+---------------------------------------*/
+.custom-prev,
+.custom-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 42px;
+  height: 42px;
+  background-color: #fff;
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(7, 29, 73, 0.10);
+  transition: all 0.3s ease;
+}
+
+.custom-prev:hover,
+.custom-next:hover {
+  background: var(--brand-gradient);
+  border-color: transparent;
+  color: #fff;
+}
+
+.custom-prev {
+  left: 15px;
+}
+
+.custom-next {
+  right: 15px;
+}
+
+/*--------------------------------------
+  Text Ellipsis
+---------------------------------------*/
+.st-txt-o {
+  white-space: nowrap !important;
+  width: 100% !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/*--------------------------------------
+  Agent Cards
+---------------------------------------*/
+.agent-card {
+  transition: all 0.4s ease;
+  background: #fff;
+  border: 1px solid var(--border-color);
+}
+
+.agent-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(7, 29, 73, 0.10);
+}
+
+.agent-overlay {
+  position: absolute;
+  bottom: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  transition: all 0.4s ease;
+}
+
+.agent-card:hover .agent-overlay {
+  bottom: 0;
+}
+
+/*--------------------------------------
+  Breadcrumb
+---------------------------------------*/
+.breadcrumb {
+  margin-bottom: 0 !important;
+}
+
+/*--------------------------------------
+  Slide Up Animation
+---------------------------------------*/
+@keyframes slideUp {
+  from {
+    transform: translateY(120%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.6s ease-out;
+}
+
+/*--------------------------------------
+  Accordion
+---------------------------------------*/
+.accordion {
+  --bs-accordion-border-color: unset !important;
+  --bs-accordion-btn-focus-box-shadow: none;
+  --bs-accordion-active-color: var(--primary-color);
+  --bs-accordion-active-bg: var(--light-color);
+}
+
+/*--------------------------------------
+  Responsive Typography
+---------------------------------------*/
+@media (max-width: 991px) {
+  :root {
+    --section-padding: 65px;
+  }
+
+  h1 {
+    font-size: 2.75rem;
+  }
+
+  h2 {
+    font-size: 2.125rem;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 55px;
+  }
+
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  h2 {
+    font-size: 1.875rem;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --section-padding: 45px;
+  }
+
+  h1 {
+    font-size: 1.875rem;
+  }
+
+  h2 {
+    font-size: 1.625rem;
+  }
+
+  h3 {
+    font-size: 1.375rem;
+  }
+}

@@ -1,0 +1,85 @@
+
+import React from "react";
+import { Container, Row, Col, Button } from "reactstrap";
+import { FaArrowRight } from "react-icons/fa";
+import { Typewriter } from "react-simple-typewriter";
+
+const HerosectionNew = () => {
+    return (
+        <section className="w-100 py-5 overflow-hidden bg-light">
+            <Container>
+                <Row className="align-items-center g-4">
+
+                    {/* LEFT CONTENT */}
+                    <Col md="7">
+                        <div className="pe-lg-4">
+
+                            <div className="d-inline-flex align-items-center gap-2 bg-white rounded-pill px-3 py-2 mb-2 small">
+                                <span className="text-warning">●</span>
+                                <small className="fw-semibold text-uppercase small text-brand-gradient">
+                                    AI-Powered Marketing & Business Growth
+                                </small>
+                            </div>
+
+                            <h1 className=" fw-bold mb-2">
+                                Forge Growth.
+                                <span className="d-block text-st">
+                                    Engineer Success.
+                                </span>
+                            </h1>
+
+                            <p className="  mb-3">
+                                We combine strategy, technology, and digital marketing
+                                to help businesses build stronger brands, accelerate
+                                growth, and achieve measurable success.
+                            </p>
+
+                            <div className="d-flex flex-wrap gap-3 mb-4">
+                                <Button
+                                    color="primary"
+                                    className="px-4 py-3 fw-semibold"
+                                    href="/contact/"
+                                >
+                                    Let's Get Started
+                                    <FaArrowRight className="ms-2" />
+                                </Button>
+
+                                <Button
+                                    color="dark"
+                                    className="px-4 py-3 fw-semibold"
+                                    href="/services/"
+                                >
+                                    Explore Services
+                                </Button>
+                            </div>
+                        </div>
+                    </Col>
+
+                    {/* RIGHT VIDEO CARD */}
+                    <Col md="5">
+                        <div className="w-100 overflow-hidden rounded-4">
+                            <video
+                                className="w-100 d-block object-fit-cover"
+                                style={{
+                                    height: "350px",
+                                    backgroundColor: "#09234B",
+                                }}
+                                autoPlay
+                                muted
+                                loop
+                                playsInline
+                                preload="metadata"
+                            >
+                                <source src="/video/hero-hero3.mp4" type="video/mp4" />
+                                Your browser does not support video playback.
+                            </video>
+                        </div>
+                    </Col>
+
+                </Row>
+            </Container>
+        </section>
+    );
+};
+
+export default HerosectionNew;
