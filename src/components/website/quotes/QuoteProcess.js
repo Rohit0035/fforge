@@ -25,7 +25,6 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 
-import api from "@/utils/axios";
 import toast from "react-hot-toast";
 
 // =====================================
@@ -123,61 +122,51 @@ const QuoteProcess = () => {
     // SUBMIT QUOTE FORM
     // =====================================
 
-    const onSubmit = async (data) => {
+   
+const onSubmit = async (data) => {
+    setLoading(true);
 
-        setLoading(true);
+    setAlert({
+        type: "",
+        message: "",
+    });
+
+    try {
+        // No API call - frontend only submission
+
+        console.log("Quote Form Data:", data);
+
+        toast.success(
+            "Your enquiry request has been submitted successfully!"
+        );
 
         setAlert({
-            type: "",
-            message: "",
+            type: "success",
+            message:
+                "Your enquiry request has been submitted successfully!",
         });
 
-        try {
+        reset(initialFormData);
 
-            const response = await api.post("/website/enquiries", data);
+    } catch (error) {
+        console.error("Enquiry form error:", error);
 
-            if (!response.data.success) {
-                throw new Error(
-                    response.data.message || "Failed to submit quote request"
-                );
-            }
+        const errorMessage =
+            error.message ||
+            "Something went wrong. Please try again.";
 
-            toast.success(
-                "Your enquiry request has been submitted successfully!"
-            );
+        setAlert({
+            type: "danger",
+            message: errorMessage,
+        });
 
-            setAlert({
-                type: "success",
-                message:
-                    response.data.message ||
-                    "Your enquiry request has been submitted successfully!",
-            });
+        toast.error(errorMessage);
 
-            // Reset form after successful submission
-            reset(initialFormData);
+    } finally {
+        setLoading(false);
+    }
+};
 
-        } catch (error) {
-
-            console.error("Enquiry form error:", error);
-
-            const errorMessage =
-                error.response?.data?.message ||
-                error.message ||
-                "Something went wrong. Please try again.";
-
-            setAlert({
-                type: "danger",
-                message: errorMessage,
-            });
-
-            toast.error(errorMessage);
-
-        } finally {
-
-            setLoading(false);
-
-        }
-    };
 
     return (
         <section className="bg-white py-4">

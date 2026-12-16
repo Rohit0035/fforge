@@ -37,7 +37,6 @@ import menuData from "./menuData";
 import Image from "next/image";
 import Logo from "@/assets/images/logo-sm.png"
 import TopHeader from "./TopHeader";
-import api from "@/utils/axios";
 export default function MainNavbar() {
   const [showSidebar, setShowSidebar] = useState(false);
   const [activeSubmenu, setActiveSubmenu] = useState(null);

@@ -83,7 +83,7 @@ const menuData = [
   },
   {
     name: "About Us",
-    path: "/about-us/",
+    path: "/",
   },
   {
     name: "Contact",

@@ -154,7 +154,6 @@ const QuoteHeroSection = () => {
 
           <Col lg="6" className="my-2 ">
             <div className="position-relative mx-auto">
-              {/* MAIN IMAGE */}
               <div className="quote-image position-relative">
                 <Image
                   src={qutimg}
@@ -163,7 +162,6 @@ const QuoteHeroSection = () => {
                 />
               </div>
 
-              {/* FREE QUOTE */}
               <div className="quote-chip quote-chip-one position-absolute top-0 start-0 translate-middle-y ms-2">
                 <Card className="border-0 shadow rounded-3 bg-white">
                   <CardBody className="d-flex align-items-center gap-2 px-3 py-2">
@@ -184,7 +182,6 @@ const QuoteHeroSection = () => {
                 </Card>
               </div>
 
-              {/* TAILORED PRICING */}
               <div className="quote-chip quote-chip-two position-absolute top-0 end-0 me-2 mt-4">
                 <Card className="border-0 shadow rounded-3 bg-white">
                   <CardBody className="d-flex align-items-center gap-2 px-3 py-2">
@@ -205,7 +202,6 @@ const QuoteHeroSection = () => {
                 </Card>
               </div>
 
-              {/* WORLDWIDE DELIVERY */}
               <div className="quote-chip quote-chip-three position-absolute bottom-0 start-0 ms-3 mb-2">
                 <Card className="border-0 shadow rounded-3 bg-white">
                   <CardBody className="d-flex align-items-center gap-2 px-3 py-2">
