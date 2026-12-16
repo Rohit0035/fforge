@@ -6,7 +6,7 @@ import { Typewriter } from "react-simple-typewriter";
 
 const HerosectionNew = () => {
     return (
-        <section className="w-100 py-5 overflow-hidden bg-light">
+        <section className="w-100 py-5 overflow-hidden bg-dark-st">
             <Container>
                 <Row className="align-items-center g-4">
 
@@ -14,21 +14,21 @@ const HerosectionNew = () => {
                     <Col md="7">
                         <div className="pe-lg-4">
 
-                            <div className="d-inline-flex align-items-center gap-2 bg-white rounded-pill px-3 py-2 mb-2 small">
+                            <div className="d-inline-flex align-items-center gap-2 shadow-lg rounded-pill px-3 py-1 bg-dark mb-2 small">
                                 <span className="text-warning">●</span>
                                 <small className="fw-semibold text-uppercase small text-brand-gradient">
                                     AI-Powered Marketing & Business Growth
                                 </small>
                             </div>
 
-                            <h1 className=" fw-bold mb-2">
+                            <h1 className=" fw-bold mb-2 text-white">
                                 Forge Growth.
                                 <span className="d-block text-st">
                                     Engineer Success.
                                 </span>
                             </h1>
 
-                            <p className="  mb-3">
+                            <p className="mb-3 text-white">
                                 We combine strategy, technology, and digital marketing
                                 to help businesses build stronger brands, accelerate
                                 growth, and achieve measurable success.
@@ -45,8 +45,8 @@ const HerosectionNew = () => {
                                 </Button>
 
                                 <Button
-                                    color="dark"
-                                    className="px-4 py-3 fw-semibold"
+                                    color="light"
+                                    className="px-4 py-3 fw-semibold st-text"
                                     href="/services/"
                                 >
                                     Explore Services

@@ -32,7 +32,7 @@ const TopHeader = () => {
   }, []);
 
   return (
-    <div className="bg-dark py-2">
+    <div className="bg-dark-st py-2">
       <Container>
         <Row className="align-items-center">
           <Col

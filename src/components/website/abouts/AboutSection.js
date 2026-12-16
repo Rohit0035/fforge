@@ -14,7 +14,7 @@ import {
 const AboutSection = () => {
     const expertise = [
         {
-            icon: <FaBullseye />,
+            icon: <FaBullseye className="text-brand-gradient" />,
             title: "Business Strategy",
             description: "Strategic planning focused on sustainable business growth.",
         },
@@ -130,7 +130,7 @@ const AboutSection = () => {
                                 {expertise.map((item, index) => (
                                     <Col xs="12" sm="6" key={index}>
                                         <div className="bg-white rounded-4 p-3 h-100 shadow-sm">
-                                            <div className="d-inline-flex align-items-center justify-content-center bg-light text-primary rounded-3 p-3 mb-3">
+                                            <div className="d-inline-flex align-items-center justify-content-center bg-brand-gradient rounded-3 p-3 mb-3">
                                                 {React.cloneElement(item.icon, {
                                                     size: 23,
                                                 })}
