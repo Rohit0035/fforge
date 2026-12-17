@@ -136,55 +136,35 @@ const ServicesSection = () => {
 
     return (
         <section className="py-5 bg-light">
-            <Container className="py-lg-4">
+            <Container className="">
 
                 {/* Section Heading */}
-                <Row className="align-items-end mb-4 mb-lg-5">
-                    <Col lg="8">
+                <Row className="align-items-end mb-3">
+                    <Col lg="8" className="mx-auto text-center">
 
-                        <span
-                            className="d-inline-block fw-bold text-uppercase mb-3"
-                            style={{
-                                color: "#0876c9",
-                                letterSpacing: "2px",
-                            }}
-                        >
-                            What We Do
-                        </span>
+                        <div className="d-inline-flex align-items-center gap-2 bg-white rounded-pill px-3 py-1 mb-2">
+                            <span className="text-warning">✦</span>
+                            <small className="fw-bold text-uppercase text-brand-gradient">
+                                What We Do
+                            </small>
+                        </div>
 
                         <h2
-                            className="display-5 fw-bold mb-3"
-                            style={{ color: "#09234B" }}
+                            className="fw-bold mb-2"
+                           
                         >
-                            Solutions That{" "}
-                            <span style={{ color: "#0876C9" }}>
+                            Solutions That       
+                            <span  className="text-st ms-2">
                                 Forge Growth
                             </span>
                         </h2>
 
-                        <p className="text-secondary mb-0 fs-6">
+                        <p className="text-secondary mb-0 ">
                             From strategy and technology to marketing and expansion,
                             we bring everything together to engineer measurable
                             business success.
                         </p>
 
-                    </Col>
-
-                    <Col
-                        lg="4"
-                        className="text-lg-end mt-3 mt-lg-0"
-                    >
-                        <Button
-                            href="/services/"
-                            className="rounded-pill px-4 py-2 fw-semibold border-0"
-                            style={{
-                                backgroundColor: "#09234B",
-                                color: "#FFFFFF",
-                            }}
-                        >
-                            Explore All Services
-                            <FaArrowRight className="ms-2" />
-                        </Button>
                     </Col>
                 </Row>
 
@@ -219,7 +199,7 @@ const ServicesSection = () => {
                             spaceBetween: 24,
                         },
                     }}
-                    className="pb-5"
+                    className="mt-4"
                 >
 
                     {services.map((service) => (

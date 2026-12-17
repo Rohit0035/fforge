@@ -37,6 +37,11 @@ import menuData from "./menuData";
 import Image from "next/image";
 import Logo from "@/assets/images/logo-sm.png"
 import TopHeader from "./TopHeader";
+import PerfectScrollbar from "react-perfect-scrollbar";
+import "react-perfect-scrollbar/dist/css/styles.css";
+
+
+
 export default function MainNavbar() {
   const [showSidebar, setShowSidebar] = useState(false);
   const [activeSubmenu, setActiveSubmenu] = useState(null);
@@ -44,39 +49,39 @@ export default function MainNavbar() {
   const [categories, setCategories] = useState([]);
 
   useEffect(() => {
-      const fetchCategories = async () => {
-          try {
-              const response = await api.get("/website/categories");
+    const fetchCategories = async () => {
+      try {
+        const response = await api.get("/website/categories");
 
-              if (response.data.success) {
-                  setCategories(response.data.categories || []);
-              }
-          } catch (error) {
-              console.error("Error fetching categories:", error);
-          }
-      };
+        if (response.data.success) {
+          setCategories(response.data.categories || []);
+        }
+      } catch (error) {
+        console.error("Error fetching categories:", error);
+      }
+    };
 
-      fetchCategories();
+    fetchCategories();
   }, []);
 
   const dynamicMenuData = menuData.map((menu) => {
     if (menu.name === "Products") {
-        return {
-            ...menu,
-            submenu: [
-                {
-                    title: "Our Products",
-                    items: categories.map((category) => ({
-                        label: category.name,
-                        path: `/product?category=${category.slug}`,
-                    })),
-                },
-            ],
-        };
+      return {
+        ...menu,
+        submenu: [
+          {
+            title: "Our Products",
+            items: categories.map((category) => ({
+              label: category.name,
+              path: `/product?category=${category.slug}`,
+            })),
+          },
+        ],
+      };
     }
 
     return menu;
-});
+  });
 
   // citypopup
   const [modalOpen, setModalOpen] = useState(false);
@@ -191,22 +196,31 @@ export default function MainNavbar() {
                       <div className="smart-megamenu shadow-sm p-3 bg-white">
                         <div className="row g-4">
                           {menu.submenu.map((sub, i) => (
-                            <div key={i} className="col">
-                              <h6 className="fw-bold text-dark mb-1 ">
+                            <div key={i} className="col" style={{ width: "220px" }}>
+                              <h6 className="fw-bold text-dark mb-1 txt-st-hide small ">
                                 {sub.title}
                               </h6>
-                              <ul className="list-unstyled  st-ul-li">
-                                {sub.items.map((item, j) => (
-                                  <li key={j} className="py-1 px-2">
-                                    <Link
-                                      href={item.path || "#"}
-                                      className="text-decoration-none text-dark fw-bold"
-                                    >
-                                      {item.label}
-                                    </Link>
-                                  </li>
-                                ))}
-                              </ul>
+                              <PerfectScrollbar
+                                options={{
+                                  suppressScrollX: true,
+                                  wheelPropagation: false,
+                                  minScrollbarLength: 30,
+                                }}
+                                style={{ maxHeight: "300px" }}
+                              >
+                                <ul className="list-unstyled st-ul-li">
+                                  {sub.items.map((item, j) => (
+                                    <li key={j} className="py-1 px-2">
+                                      <Link
+                                        href={item.path || "#"}
+                                        className="text-decoration-none text-dark small"
+                                      >
+                                        {item.label}
+                                      </Link>
+                                    </li>
+                                  ))}
+                                </ul>
+                              </PerfectScrollbar>
                             </div>
                           ))}
                         </div>
@@ -241,7 +255,7 @@ export default function MainNavbar() {
                   </Button>
                 </InputGroup> */}
 
-                <Link href="get-a-quote"  className="btn btn-primary px-2" style={{ width: "150px" }}>
+                <Link href="get-a-quote" className="btn btn-primary px-2" style={{ width: "150px" }}>
                   Get a Quote
                 </Link>
                 {/* <UncontrolledDropdown>
@@ -313,7 +327,7 @@ export default function MainNavbar() {
                     className="d-flex justify-content-between align-items-center px-3 py-2"
                     onClick={() => toggleChild(sub.title)}
                   >
-                    <span>{sub.title}</span>
+                    <span className="small fw-bold">{sub.title}</span>
                     <FaChevronDown
                       className={`small transition ${expandedChild === sub.title ? "rotate" : ""
                         }`}
@@ -323,7 +337,7 @@ export default function MainNavbar() {
                   <Collapse isOpen={expandedChild === sub.title}>
                     <ul className="list-unstyled ms-3 mt-1">
                       {sub.items.map((item, i) => (
-                        <li key={i} className="w-100 py-2">
+                        <li key={i} className="w-100 small">
                           <Link
                             href={item.path || "#"}
                             className="text-decoration-none text-dark py-3"

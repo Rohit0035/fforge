@@ -197,45 +197,26 @@ const IndustryMarquee = ({ items, reverse = false, speed = 35 }) => {
             <Link
               key={`${industry.name}-${index}`}
               href={industry.path}
-              className="text-decoration-none d-inline-flex align-items-center"
+              className="text-decoration-none d-inline-flex align-items-center bg-light rounded-5 p-2 shadow-sm"
               style={{
-                gap: "12px",
-                padding: "15px 22px",
-                backgroundColor: "#FFFFFF",
-                border: "1px solid #E5EAF1",
-                borderRadius: "50px",
-                color: "#09234B",
-                fontSize: "15px",
-                fontWeight: 600,
-                whiteSpace: "nowrap",
-                boxShadow: "0 4px 16px rgba(9,35,75,0.05)",
-                transition: "all 0.3s ease",
+                
               }}
             >
               <span
-                className="d-flex align-items-center justify-content-center"
+                className="d-flex align-items-center justify-content-center rounded-circle bg-primary text-white me-2"
                 style={{
-                  width: "34px",
-                  height: "34px",
-                  minWidth: "34px",
+                  width: "40px",
+                  height: "40px",
+                  minWidth: "40px",
                   borderRadius: "50%",
-                  backgroundColor: "#FFF3E3",
-                  color: "#34bf55",
-                  fontSize: "15px",
                 }}
               >
-                <Icon />
+                <Icon size="22"/>
               </span>
 
               {industry.name}
 
-              <FaArrowRight
-                style={{
-                  color: "#0876C9",
-                  fontSize: "12px",
-                  marginLeft: "3px",
-                }}
-              />
+              <FaArrowRight className="ms-1 text-success"/>
             </Link>
           );
         })}
@@ -253,32 +234,16 @@ const IndustriesSection = () => {
       className="py-5 overflow-hidden bg-white"
     >
       <Container fluid className="px-0">
-        <Container className="py-4">
           <Row className="align-items-center mb-4">
-            <Col lg="8" className="mb-4 mb-lg-0">
-              <div
-                className="d-inline-flex align-items-center mb-3"
-                style={{
-                  gap: "9px",
-                  color: "#34bf55",
-                  fontSize: "13px",
-                  fontWeight: 700,
-                  letterSpacing: "1.5px",
-                  textTransform: "uppercase",
-                }}
-              >
-                <span
-                  style={{
-                    width: "28px",
-                    height: "2px",
-                    backgroundColor: "#34bf55",
-                  }}
-                />
-                Industries We Empower
+             <Col lg="8" className="mb-4 mb-lg-0 mx-auto text-center">
+              <div className="d-inline-flex align-items-center gap-2 bg-light rounded-pill px-3 mb-2">
+                <span className="text-warning">✦</span>
+                <small className="fw-bold text-uppercase text-brand-gradient">
+                  Industries We Empower
+                </small>
               </div>
-
               <h2
-                className="mb-3"
+                className="mb-2"
                 style={{
                   color: "#09234B",
                   fontSize: "clamp(30px, 4vw, 46px)",
@@ -293,42 +258,15 @@ const IndustriesSection = () => {
                 </span>
               </h2>
 
-              <p
-                className="mb-0"
-                style={{
-                  color: "#64748B",
-                  fontSize: "16px",
-                  lineHeight: 1.8,
-                  maxWidth: "680px",
-                }}
-              >
+              <p  className="mb-0 text-center">
                 From emerging startups to established enterprises, we combine
                 strategy, technology, and AI-powered marketing to help businesses
                 innovate, compete, and grow.
               </p>
             </Col>
-
-            <Col lg="4" className="text-lg-end">
-              <Button
-                tag={Link}
-                href="/industries/"
-                className="border-0 rounded-pill px-4 py-3"
-                style={{
-                  backgroundColor: "#09234B",
-                  color: "#FFFFFF",
-                  fontSize: "14px",
-                  fontWeight: 600,
-                  boxShadow: "0 6px 18px rgba(9,35,75,0.12)",
-                }}
-              >
-                Explore All Industries{" "}
-                <FaArrowRight className="ms-2" />
-              </Button>
-            </Col>
           </Row>
-        </Container>
 
-        <div className="mt-3">
+        <div className="">
           <IndustryMarquee
             items={firstRow}
             reverse={true}
@@ -344,7 +282,7 @@ const IndustriesSection = () => {
           </div>
         </div>
 
-       
+
       </Container>
     </section>
   );
