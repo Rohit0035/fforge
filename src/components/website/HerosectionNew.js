@@ -6,7 +6,7 @@ import { Typewriter } from "react-simple-typewriter";
 
 const HerosectionNew = () => {
     return (
-        <section className="w-100 py-5 overflow-hidden bg-dark-st">
+        <section className="w-100 py-5 overflow-hidden bg-dark-st rounded-bottom-5">
             <Container>
                 <Row className="align-items-center g-4">
 

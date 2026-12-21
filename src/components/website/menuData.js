@@ -13,7 +13,7 @@ const menuData = [
         title: "Marketing Strategy & GTM",
         path: "/services/marketing-strategy-gtm/",
         items: [
-          { label: "B2B Marketing Strategy", path: "/services/b2b-marketing-strategy/" },
+          { label: "B2B Marketing Strategy", path: "/services/marketing-strategy/b2b-marketing" },
           { label: "Go-to-Market Strategy", path: "/services/go-to-market-strategy/" },
           { label: "Marketing Consulting", path: "/services/marketing-consulting/" },
           { label: "Market Research", path: "/services/market-research/" },
@@ -381,8 +381,8 @@ const menuData = [
         title: "",
         items: [
           { label: "Resources", path: "#" },
-          { label: "About Us", path: "#" },
-          { label: "Contact", path: "#" },
+          { label: "About Us", path: "/about" },
+          { label: "Contact", path: "/contact" },
         ],
       },
     ],

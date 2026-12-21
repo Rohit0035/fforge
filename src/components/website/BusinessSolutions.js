@@ -210,7 +210,7 @@ const solutions = [
 
 const BusinessSolutions = () => {
   return (
-    <section className="py-5 bg-primary overflow-hidden">
+    <section className="py-5 bg-primary overflow-hidden rounded-bottom-5 rounded-top-5">
       <Container className="">
 
         {/* Section Heading */}

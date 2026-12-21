@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useEffect, useRef } from "react";
@@ -13,32 +14,32 @@ import {
 } from "reactstrap";
 
 import {
-  FaServer,
-  FaShieldAlt,
-  FaNetworkWired,
-  FaTools,
+  FaBullseye,
+  FaChartLine,
+  FaLightbulb,
   FaCheckCircle,
   FaArrowRight,
-  FaHeadset,
+  FaRocket,
   FaLaptopCode,
+  FaMagnifyingGlass,
 } from "react-icons/fa";
 
 import gsap from "gsap";
-import abouthero from "@/assets/images/abt-hero.jpg"
+import abouthero from "@/assets/images/common/abt-hero.jpg";
 import Image from "next/image";
 
 const AboutHero = () => {
   const heroRef = useRef(null);
   const imageRef = useRef(null);
-  const contentRef = useRef(null);
+  const headingRef = useRef(null);
   const badgeRef = useRef(null);
-  const statsRef = useRef(null);
+  const featureRef = useRef(null);
   const glowRef = useRef(null);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      gsap.from(contentRef.current?.children, {
-        y: 35,
+      gsap.from(headingRef.current?.children, {
+        y: 30,
         opacity: 0,
         duration: 0.8,
         stagger: 0.12,
@@ -46,9 +47,8 @@ const AboutHero = () => {
       });
 
       gsap.from(imageRef.current, {
-        x: 45,
+        x: 40,
         opacity: 0,
-        scale: 0.96,
         duration: 1,
         delay: 0.2,
         ease: "power3.out",
@@ -58,21 +58,21 @@ const AboutHero = () => {
         y: -20,
         opacity: 0,
         duration: 0.7,
-        delay: 0.7,
+        delay: 0.6,
         ease: "back.out(1.5)",
       });
 
-      gsap.from(statsRef.current?.children, {
-        y: 20,
+      gsap.from(featureRef.current?.children, {
+        y: 25,
         opacity: 0,
-        duration: 0.6,
-        delay: 0.7,
-        stagger: 0.1,
-        ease: "power2.out",
+        duration: 0.7,
+        stagger: 0.15,
+        delay: 0.4,
+        ease: "power3.out",
       });
 
       gsap.to(imageRef.current, {
-        y: -8,
+        y: -7,
         duration: 3,
         ease: "sine.inOut",
         repeat: -1,
@@ -80,15 +80,15 @@ const AboutHero = () => {
       });
 
       gsap.to(badgeRef.current, {
-        y: -7,
-        duration: 2.4,
+        y: -8,
+        duration: 2.5,
         ease: "sine.inOut",
         repeat: -1,
         yoyo: true,
       });
 
       gsap.to(glowRef.current, {
-        scale: 1.08,
+        scale: 1.1,
         opacity: 0.7,
         duration: 3,
         ease: "sine.inOut",
@@ -103,148 +103,207 @@ const AboutHero = () => {
   return (
     <section
       ref={heroRef}
-      className="position-relative overflow-hidden bg-light py-4 py-lg-4"
+      className="position-relative overflow-hidden bg-light py-5"
       aria-labelledby="about-page-title"
     >
+      {/* Background Decoration */}
       <div
         ref={glowRef}
-        className="position-absolute top-0 end-0 translate-middle rounded-circle bg-warning bg-opacity-10 opacity-50 d-none d-lg-block"
-        aria-hidden="true"
+        className="position-absolute top-0 end-0 rounded-circle bg-warning bg-opacity-10 d-none d-lg-block"
+        style={{
+          width: "350px",
+          height: "350px",
+          filter: "blur(65px)",
+          pointerEvents: "none",
+        }}
       />
 
-      <Container className="">
+      <Container className="position-relative">
 
-        <Row className="align-items-center">
-
-          <Col lg="6" className="mb-3 mb-md-0">
-
-            <div ref={contentRef}>
+        {/* Top Heading */}
+        <Row className="mb-4 mb-lg-5">
+          <Col lg="9" xl="8">
+            <div ref={headingRef}>
 
               <Badge
                 pill
                 color="light"
-                className="px-3 py-2 mb-3 text-dark border border-warning-subtle"
+                className="px-3 py-2 mb-3 bg-brand-gradient text-white"
               >
-                ABOUT ALPHA EDGE IT SERVICES
+                <FaLightbulb className="text-white me-2" />
+                ABOUT FFORGE360
               </Badge>
 
-              <h1
+              <h2
                 id="about-page-title"
-                className="fw-bold text-dark mb-3"
+                className="fw-bold text-dark display-6 mb-3"
               >
-                Reliable IT Solutions Built Around{" "}
-                <span className="text-st">
-                  Your Business
-                </span>
-              </h1>
+                We Bring Strategy, Technology & Marketing Together To
+                <span className="text-st"> Engineer Growth.</span>
+              </h2>
 
-              <p className=" mb-3">
-                Alpha Edge IT Services helps businesses manage
-                their technology with dependable IT support,
-                computer hardware, networking, cybersecurity,
-                and practical technology solutions.
+              <p className="text-secondary mb-0 lh-lg">
+                An AI-powered marketing and business growth partner
+                helping brands build stronger digital foundations,
+                reach the right audiences and turn opportunities
+                into meaningful business progress.
               </p>
 
-              <div className="d-flex flex-column gap-2 mb-4">
+            </div>
+          </Col>
+        </Row>
 
-                <div className="d-flex align-items-center gap-2 text-dark">
-                  <FaCheckCircle className="text-st flex-shrink-0" />
-                  <span>
-                    Business-focused IT support and technology services
+        {/* Main Editorial Layout */}
+        <Row className="align-items-stretch g-4">
+
+          {/* Left Content Panel */}
+          <Col lg="7">
+            <div className="h-100 d-flex flex-column justify-content-between pe-lg-3">
+
+              <div>
+
+                <div className="d-flex align-items-center gap-2 mb-3">
+                  <span
+                    className="rounded-pill bg-success"
+                    style={{ width: "35px", height: "3px" }}
+                  />
+                  <span className="text-st fw-bold small text-uppercase">
+                    What Drives Us
                   </span>
                 </div>
 
-                <div className="d-flex align-items-center gap-2 text-dark">
-                  <FaCheckCircle className="text-st flex-shrink-0" />
-                  <span>
-                    Reliable computer hardware and infrastructure solutions
-                  </span>
-                </div>
+                <h3 className="fw-bold text-dark mb-3">
+                  Growth Is Not Just A Goal.
+                  <span className="text-st"> It's A Process.</span>
+                </h3>
 
-                <div className="d-flex align-items-center gap-2 text-dark">
-                  <FaCheckCircle className="text-st flex-shrink-0" />
-                  <span>
-                    Practical networking and cybersecurity support
-                  </span>
+                <p className="text-secondary lh-lg mb-3">
+                  At FFORGE360, we believe sustainable growth comes
+                  from the right combination of business strategy,
+                  creative thinking and intelligent execution.
+                </p>
+
+                <p className="text-secondary lh-lg mb-4">
+                  From marketing strategy and website development
+                  to SEO, AI search visibility, automation and
+                  demand generation, we help businesses create
+                  connected digital growth experiences.
+                </p>
+
+                {/* Checklist */}
+                <div className="d-flex flex-column gap-3 mb-4">
+
+                  <div className="d-flex align-items-center gap-2">
+                    <FaCheckCircle className="text-st flex-shrink-0" />
+                    <span className="text-dark">
+                      Business-focused marketing strategies
+                    </span>
+                  </div>
+
+                  <div className="d-flex align-items-center gap-2">
+                    <FaCheckCircle className="text-st flex-shrink-0" />
+                    <span className="text-dark">
+                      Intelligent digital and AI solutions
+                    </span>
+                  </div>
+
+                  <div className="d-flex align-items-center gap-2">
+                    <FaCheckCircle className="text-st flex-shrink-0" />
+                    <span className="text-dark">
+                      Performance-driven growth initiatives
+                    </span>
+                  </div>
+
                 </div>
 
               </div>
 
-              <div className="d-flex flex-wrap gap-3 ">
-
+              <div className="pt-2">
                 <Button
                   color="primary"
+                  href="/contact/"
                   className="px-4 py-3 rounded-3 border-0 shadow-sm"
-                  href="/contact"
                 >
-                   Explore IT Services
-                  <FaArrowRight
-                    className="ms-2"
-                    size={13}
-                  />
+                  Let's Talk Growth
+                  <FaArrowRight className="ms-2" size={13} />
                 </Button>
-
-              
               </div>
 
             </div>
-
           </Col>
 
-          <Col lg="6" className="mb-3 mb-md-0">
-
-            <div className="position-relative px-2 px-lg-4">
-
-              <div
-                className="position-absolute top-0 end-0 w-75 h-75 bg-light-subtle rounded-4 rotate-3"
-              />
+          {/* Right Image Panel */}
+          <Col lg="5">
+            <div className="position-relative h-100 px-1 px-md-3">
 
               <div
                 ref={imageRef}
-                className="position-relative overflow-hidden rounded-4 shadow-lg bg-light border"
+                className="position-relative overflow-hidden rounded-4 shadow-lg h-100"
+                style={{ minHeight: "420px" }}
               >
 
                 <Image
                   src={abouthero}
-                  alt="Alpha Edge IT Services technology and hardware support"
-                  className="w-100 object-fit-cover"
-                  loading="eager"
+                  alt="FFORGE360 business strategy, technology and digital marketing"
+                  fill
+                  priority
+                  sizes="(max-width: 991px) 100vw, 58vw"
+                  className="object-fit-cover"
                 />
 
-                <div className="position-absolute bottom-0 start-0 end-0 p-4 bg-dark bg-opacity-75">
+                {/* Image Overlay */}
+                <div
+                  className="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-end p-4 p-md-5"
+                  style={{
+                    background:
+                      "linear-gradient(0deg, rgba(5,20,45,0.95) 0%, rgba(5,20,45,0.10) 75%)",
+                  }}
+                >
 
-                  <div className="text-white fw-semibold fs-5">
-                    Technology that works for your business
-                  </div>
+                  <Badge
+                    color="warning"
+                    className="align-self-start text-dark px-3 py-2 mb-3"
+                  >
+                    OUR PHILOSOPHY
+                  </Badge>
 
-                  <div className="text-white-50 small mt-1">
-                    IT support • Hardware • Networking • Security
-                  </div>
+                  <h3 className="text-white fw-bold display-6 mb-2">
+                    Forge Growth.
+                    <br />
+                    Engineer Success.
+                  </h3>
+
+                  <p className="text-white-50 mb-0">
+                    Strategy. Technology. Marketing. Growth.
+                  </p>
 
                 </div>
 
               </div>
 
+              {/* Floating Brand Card */}
               <Card
-                ref={badgeRef}
-                className="position-absolute border-0 shadow-lg rounded-4 start-0 gsap-move "
-                style={{top:"100px"}}
+                innerRef={badgeRef}
+                className="position-absolute top-0 start-0 border-0 shadow-lg rounded-4"
+                style={{
+                  transform: "translate(-5%, -15%)",
+                  zIndex: 2,
+                }}
               >
-                <CardBody className="p-3 ">
+                <CardBody className="p-3">
 
-                  <div className="d-flex align-items-center gap-3 ">
+                  <div className="d-flex align-items-center gap-3">
 
-                    <div className="rounded-3 d-flex align-items-center justify-content-center flex-shrink-0 gradient-bg-dark bg-opacity-10 text-st p-3">
-                      <FaServer size={19} />
+                    <div className="rounded-3 gradient-bg-dark text-st p-3">
+                      <FaRocket size={22} />
                     </div>
 
                     <div>
-                      <div className="fw-bold text-dark">
-                        Technology Partner
-                      </div>
-
+                      <h6 className="fw-bold text-dark mb-1">
+                        Growth Starts Here
+                      </h6>
                       <small className="text-secondary">
-                        IT support & infrastructure
+                        Think strategically. Grow intelligently.
                       </small>
                     </div>
 
@@ -253,42 +312,7 @@ const AboutHero = () => {
                 </CardBody>
               </Card>
 
-              <div className="position-absolute d-none d-md-block end-0  translate-middle-y"  
-                 style={{bottom:'100px'}}
-              >
-
-                <Card className="border-0 shadow-lg rounded-4 gsap-float">
-
-                  <CardBody className="p-3">
-
-                    <div className="d-flex align-items-center gap-3">
-
-                      <div className="rounded-3 d-flex align-items-center justify-content-center gradient-bg-dark text-st p-3">
-                        <FaShieldAlt size={17} />
-                      </div>
-
-                      <div>
-                        <div className="fw-bold text-dark">
-                          Secure IT
-                        </div>
-
-                        <small className="text-secondary">
-                          Built for business
-                        </small>
-                      </div>
-
-                    </div>
-
-                  
-
-                  </CardBody>
-
-                </Card>
-
-              </div>
-
             </div>
-
           </Col>
 
         </Row>

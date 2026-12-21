@@ -3,10 +3,11 @@
 import React, { useEffect, useRef } from "react";
 import { Container, Row, Col, Card, CardBody } from "reactstrap";
 import {
-    FaProjectDiagram,
-    FaUsers,
-    FaHeadset,
-    FaServer,
+   
+    FaBullseye,
+    FaChartLine,
+    FaLaptopCode,
+    FaGlobe
 } from "react-icons/fa";
 import gsap from "gsap";
 
@@ -17,31 +18,31 @@ const StatsCounter = () => {
     const animatedRef = useRef(false);
 
     const stats = [
-        {
-            number: 50,
-            suffix: "+",
-            label: "Projects Delivered",
-            icon: FaProjectDiagram,
-        },
-        {
-            number: 20,
-            suffix: "+",
-            label: "Happy Clients",
-            icon: FaUsers,
-        },
-        {
-            number: 24,
-            suffix: "/7",
-            label: "Support Availability",
-            icon: FaHeadset,
-        },
-        {
-            number: 100,
-            suffix: "+",
-            label: "Technology Solutions",
-            icon: FaServer,
-        },
-    ];
+    {
+        number: 50,
+        suffix: "+",
+        label: "Marketing Solutions",
+        icon: FaBullseye,
+    },
+    {
+        number: 20,
+        suffix: "+",
+        label: "Growth Strategies",
+        icon: FaChartLine,
+    },
+    {
+        number: 10,
+        suffix: "+",
+        label: "Digital Services",
+        icon: FaLaptopCode,
+    },
+    {
+        number: 360,
+        suffix: "°",
+        label: "Growth Approach",
+        icon: FaGlobe,
+    },
+];
 
     const primaryGradient =
         "linear-gradient(135deg, #00152f 0%, #003b9b 38%, #0878f9 72%, #00c8ff 100%)";
@@ -106,7 +107,7 @@ const StatsCounter = () => {
     return (
         <section
             ref={sectionRef}
-            className="position-relative overflow-hidden py-4"
+            className="position-relative overflow-hidden py-5"
             style={{
                 background:
                     "linear-gradient(135deg, #05080d 0%, #0a1019 48%, #05080d 100%)",
@@ -194,7 +195,7 @@ const StatsCounter = () => {
                                                     "0 10px 30px rgba(0,100,255,.12)",
                                             }}
                                         >
-                                            <Icon size={19} />
+                                            <Icon size={24} />
                                         </div>
 
                                         {/* Counter */}
