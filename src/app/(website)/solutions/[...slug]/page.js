@@ -18,7 +18,8 @@ export async function generateMetadata({ params }) {
 
     if (!solution) return {};
 
-    const canonicalUrl = `https://fforge360.com/solutions/${slug.join("/")}/`;
+    // const canonicalUrl = `https://fforge360.com/solutions/${slug.join("/")}/`;
+    const canonicalUrl = `https://fforge-two.vercel.app/solutions/${slug.join("/")}/`;
 
     return {
         title: solution.seo.title,
