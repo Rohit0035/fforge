@@ -21,7 +21,9 @@ export async function generateMetadata({ params }) {
 
     if (!industry) return {};
 
-    const canonicalUrl = `https://fforge360.com/industries/${currentSlug}/`;
+    // const canonicalUrl = `https://fforge360.com/industries/${currentSlug}/`;
+    const canonicalUrl = `https://fforge-two.vercel.app/industries/${slug.join("/")}/`;
+
 
     return {
         title: industry.seo.title,
