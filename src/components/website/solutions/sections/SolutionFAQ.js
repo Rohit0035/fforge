@@ -12,14 +12,14 @@ import {
 
 const SolutionFAQ = ({ data }) => {
     return (
-        <section className="py-5">
-            <Container className="py-lg-5">
-                <Row className="g-5">
+        <section className="pt-5 pb-0">
+            <Container className="">
+                <Row className="g-4">
                     <Col lg="4" data-aos="zoom-in">
-                        <span className="text-primary fw-bold small text-uppercase">
+                        <span className="text-brand-gradient fw-bold small text-uppercase">
                             COMMON QUESTIONS
                         </span>
-                        <h2 className="display-6 fw-bold mt-2">
+                        <h2 className="fw-bold mt-2">
                             Frequently Asked Questions
                         </h2>
                         <p className="text-secondary">

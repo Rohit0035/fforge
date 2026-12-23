@@ -37,7 +37,7 @@ const HerosectionNew = () => {
                             <div className="d-flex flex-wrap gap-3 mb-4">
                                 <Button
                                     color="primary"
-                                    className="px-4 py-3 fw-semibold"
+                                    className=" fw-semibold"
                                     href="/contact/"
                                 >
                                     Let's Get Started
@@ -46,7 +46,7 @@ const HerosectionNew = () => {
 
                                 <Button
                                     color="light"
-                                    className="px-4 py-3 fw-semibold st-text"
+                                    className="btn-btn-primary fw-semibold st-text d-none d-sm-block"
                                     href="/services/"
                                 >
                                     Explore Services

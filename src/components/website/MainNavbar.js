@@ -39,6 +39,7 @@ import Logo from "@/assets/images/logo-sm.png"
 import TopHeader from "./TopHeader";
 import PerfectScrollbar from "react-perfect-scrollbar";
 import "react-perfect-scrollbar/dist/css/styles.css";
+import { HiMiniBars3BottomLeft } from "react-icons/hi2";
 
 
 
@@ -160,10 +161,10 @@ export default function MainNavbar() {
                   </InputGroup>
                 </div> */}
                 <button
-                  className="btn btn-link text-dark d-lg-none fs-5 px-0 ms-3"
+                  className="btn btn-link text-dark d-lg-none fs-5 px-0 ms-3 me-2 fw-bold"
                   onClick={toggleSidebar}
                 >
-                  <FaBars size={22} />
+                  <HiMiniBars3BottomLeft size={24} />
                 </button>
               </div>
 

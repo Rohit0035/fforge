@@ -5,17 +5,17 @@ import { FaArrowRight } from "react-icons/fa";
 
 const SolutionProcess = ({ data }) => {
     return (
-        <section className="py-5 text-white" style={{ background: "#09234B" }}>
-            <Container className="py-lg-5">
-                <Row className="mb-5">
+        <section className="py-5 text-white bg-dark-st rounded-top-5 rounded-bottom-5">
+            <Container >
+                <Row className="mb-4">
                     <Col lg="8" data-aos="zoom-in">
-                        <span className="text-warning fw-bold small text-uppercase">
+                        <span className="text-brand-gradient fw-bold small text-uppercase">
                             HOW WE WORK
                         </span>
-                        <h2 className="display-6 fw-bold mt-2">
+                        <h2 className="fw-bold mt-2 text-white">
                             A Clear Process From Strategy to Results
                         </h2>
-                        <p className="text-white-50 mb-0">
+                        <p className="text-white mb-0">
                             A structured approach that keeps every stage
                             aligned with your business objectives.
                         </p>
@@ -27,16 +27,16 @@ const SolutionProcess = ({ data }) => {
                         <Col lg="3" md="6" key={item.title} data-aos="zoom-in">
                             <div className="h-100 border border-white border-opacity-25 rounded-4 p-4">
                                 <div className="d-flex justify-content-between align-items-center mb-4">
-                                    <span className="display-5 fw-bold text-warning">
+                                    <span className="display-5 fw-bold text-info">
                                         0{index + 1}
                                     </span>
                                     {index !== data.length - 1 && (
-                                        <FaArrowRight className="text-warning" />
+                                        <FaArrowRight className="text-info" />
                                     )}
                                 </div>
 
-                                <h4 className="fw-bold">{item.title}</h4>
-                                <p className="text-white-50 mb-0">
+                                <h4 className="fw-bold text-white">{item.title}</h4>
+                                <p className="text-white mb-0">
                                     {item.description}
                                 </p>
                             </div>

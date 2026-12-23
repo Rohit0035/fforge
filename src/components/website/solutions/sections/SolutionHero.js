@@ -6,26 +6,26 @@ import { FaArrowRight, FaCheckCircle } from "react-icons/fa";
 
 const SolutionHero = ({ data }) => {
     return (
-        <section className="py-5 text-white" style={{ background: "#09234B" }}>
-            <Container className="py-lg-5">
-                <Row className="align-items-center g-5">
+        <section className="py-5 text-white bg-dark-st rounded-bottom-5">
+            <Container>
+                <Row className="align-items-center g-3">
                     <Col lg="7" data-aos="zoom-in">
-                        <Badge color="warning" className="text-dark px-3 py-2 mb-3">
+                        <Badge color="primary" className="text-brand-gradient px-3 py-2 mb-3">
                             {data.eyebrow}
                         </Badge>
 
-                        <h1 className="display-4 fw-bold mb-4">
+                        <h2 className="text-white fw-bold mb-2">
                             {data.title}
-                        </h1>
+                        </h2>
 
-                        <p className="lead text-white-50 mb-4">
+                        <p className=" text-white mb-3">
                             {data.description}
                         </p>
 
                         <div className="d-flex flex-wrap gap-3 mb-4">
                             {data.points.map((point) => (
                                 <span key={point} className="small">
-                                    <FaCheckCircle className="text-warning me-2" />
+                                    <FaCheckCircle className="text-st me-2" />
                                     {point}
                                 </span>
                             ))}
@@ -35,8 +35,7 @@ const SolutionHero = ({ data }) => {
                             <Button
                                 tag={Link}
                                 href="/contact/"
-                                color="warning"
-                                className="fw-bold px-4 py-3 text-dark"
+                                className="btn btn-primary"
                             >
                                 Discuss Your Project <FaArrowRight className="ms-2" />
                             </Button>
@@ -44,9 +43,7 @@ const SolutionHero = ({ data }) => {
                             <Button
                                 tag="a"
                                 href="#solution-overview"
-                                outline
-                                color="light"
-                                className="px-4 py-3"
+                                className="btn btn-primary d-none d-sm-block"
                             >
                                 Explore Solution
                             </Button>
@@ -55,15 +52,15 @@ const SolutionHero = ({ data }) => {
 
                     <Col lg="5" data-aos="zoom-in">
                         <div className="bg-white bg-opacity-10 border border-white border-opacity-25 rounded-4 p-4 p-lg-5">
-                            <span className="text-warning fw-bold small text-uppercase">
+                            <span className="text-white fw-bold small text-uppercase">
                                 FFORGE360
                             </span>
 
-                            <h3 className="fw-bold mt-3 mb-4">
+                            <h3 className="fw-bold mt-3 mb-4 text-st">
                                 Strategy. Technology. Marketing. Growth.
                             </h3>
 
-                            <p className="text-white-50 mb-4">
+                            <p className="text-white mb-4">
                                 Connected digital solutions designed around
                                 your business objectives and customer needs.
                             </p>
@@ -71,7 +68,7 @@ const SolutionHero = ({ data }) => {
                             <div className="border-top border-white border-opacity-25 pt-3">
                                 <div className="d-flex justify-content-between align-items-center">
                                     <span>Business-focused approach</span>
-                                    <FaCheckCircle className="text-warning" />
+                                    <FaCheckCircle className="text-st" />
                                 </div>
                             </div>
                         </div>

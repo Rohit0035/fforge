@@ -6,10 +6,10 @@ import { FaArrowRight } from "react-icons/fa";
 const SolutionOverview = ({ data }) => {
     return (
         <section id="solution-overview" className="py-5">
-            <Container className="py-lg-5">
-                <Row className="align-items-center g-5">
+            <Container className="">
+                <Row className="align-items-center g-3">
                     <Col lg="5" data-aos="zoom-in">
-                        <span className="text-primary fw-bold text-uppercase small">
+                        <span className="text-brand-gradient fw-bold text-uppercase small">
                             {data.eyebrow}
                         </span>
 
@@ -19,11 +19,11 @@ const SolutionOverview = ({ data }) => {
                     </Col>
 
                     <Col lg="7" data-aos="zoom-in">
-                        <p className="text-secondary fs-5">
+                        <p className="text-secondary">
                             {data.description}
                         </p>
 
-                        <div className="bg-light border-start border-4 border-warning rounded-3 p-4 mt-4">
+                        <div className="bg-light border-start border-4 border-info rounded-3 p-4 mt-4">
                             <h5 className="fw-bold mb-2">
                                 A smarter way forward
                             </h5>
@@ -34,7 +34,7 @@ const SolutionOverview = ({ data }) => {
 
                         <a
                             href="/contact/"
-                            className="text-primary text-decoration-none fw-bold d-inline-flex align-items-center gap-2 mt-4"
+                            className="text-st text-decoration-none fw-bold d-inline-flex align-items-center gap-2 mt-4"
                         >
                             Talk to Our Team <FaArrowRight />
                         </a>
