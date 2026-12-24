@@ -278,7 +278,6 @@ const BusinessSolutions = () => {
                   >
                     <CardBody className="p-4 d-flex flex-column">
 
-                      {/* Icon and Number */}
                       <div className="d-flex align-items-center justify-content-between mb-4">
                         <div className="bg-brand-gradient rounded-4 shadow-sm p-3">
                           <Icon
@@ -292,7 +291,6 @@ const BusinessSolutions = () => {
                         </span>
                       </div>
 
-                      {/* Title and Description */}
                       <div className="mb-3">
                         <div
                           className={`text-${iconColor} fw-bold text-uppercase small mb-2`}

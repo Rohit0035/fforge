@@ -14,13 +14,13 @@ const HomeIndex = () => {
   return (
     <>
       <HerosectionNew />
-      <AboutSection/>
-      <ServicesSection/>
-      <IndustriesSection/>
-      <BusinessSolutions/>
-      <TechnologySection/>
-      <ResourcesSection/>
-      <ContactSection/>
+      <AboutSection />
+      <ServicesSection />
+      <IndustriesSection />
+      {/* <BusinessSolutions/> */}
+      {/* <TechnologySection/> */}
+      <ResourcesSection />
+      <ContactSection />
     </>
   );
 };

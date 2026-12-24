@@ -10,6 +10,7 @@ import {
     FaArrowRight,
     FaCheckCircle,
 } from "react-icons/fa";
+import ContactForm from "../common/ContactForm";
 
 const AboutSection = () => {
     const expertise = [
@@ -37,7 +38,7 @@ const AboutSection = () => {
 
     return (
         <section className="py-5 bg-white overflow-hidden">
-            <Container className="py-lg-4">
+            <Container >
                 <Row className="align-items-center g-4 g-lg-5">
 
                     {/* LEFT CONTENT */}
@@ -98,7 +99,7 @@ const AboutSection = () => {
 
                             <Button
                                 tag={Link}
-                                href="/about-us/"
+                                href="/about"
                                 color="primary"
                                 className="px-4 py-3 fw-semibold"
                             >

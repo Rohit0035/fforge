@@ -201,14 +201,14 @@ export default function MainNavbar() {
                               <h6 className="fw-bold text-dark mb-1 txt-st-hide small ">
                                 {sub.title}
                               </h6>
-                              <PerfectScrollbar
+                              {/* <PerfectScrollbar
                                 options={{
                                   suppressScrollX: true,
                                   wheelPropagation: false,
                                   minScrollbarLength: 30,
                                 }}
                                 style={{ maxHeight: "300px" }}
-                              >
+                              > */}
                                 <ul className="list-unstyled st-ul-li">
                                   {sub.items.map((item, j) => (
                                     <li key={j} className="py-1 px-2">
@@ -221,7 +221,7 @@ export default function MainNavbar() {
                                     </li>
                                   ))}
                                 </ul>
-                              </PerfectScrollbar>
+                              {/* </PerfectScrollbar> */}
                             </div>
                           ))}
                         </div>

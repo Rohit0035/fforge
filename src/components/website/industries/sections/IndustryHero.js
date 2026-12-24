@@ -21,7 +21,7 @@ const IndustryHero = ({ data }) => {
                 <Row className="align-items-center gy-5">
                     <Col lg={7} data-aos="zoom-in">
                         <span
-                            className="d-inline-block rounded-pill px-2 small py-1 mb-2 fw-semibold bg-brand-gradient">
+                            className="d-inline-block text-brand-gradient small mb-2">
                             {data?.hero?.eyebrow || data?.category}
                         </span>
 

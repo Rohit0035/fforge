@@ -75,7 +75,7 @@ const ContactSection = () => {
             <Container className="">
 
                 {/* Section Heading */}
-                <Row className="align-items-end mb-5">
+                <Row className="align-items-end mb-3">
                     <Col lg="7" data-aos="zoom-in">
                         <span className="d-inline-flex align-items-center gap-2 rounded-pill bg-light px-3 py-2 text-brand-gradient fw-semibold small mb-3">
                             <span className="bg-warning rounded-circle p-1"></span>
@@ -250,10 +250,23 @@ const ContactSection = () => {
                     {/* Right Contact Form */}
                     <Col lg="7" className="bg-light p-4 p-lg-5">
 
-                       <ContactForm/>
-
+                        <ContactForm
+                            size="large"
+                            showHeader={true}
+                            showLabels={true}
+                            buttonText="Get Started"
+                            fields={[
+                                "name",
+                                "email",
+                                "phone",
+                                "company",
+                                "service",
+                                "budget",
+                                "message",
+                            ]}
+                        />
                     </Col>
-                </Row>     
+                </Row>
             </Container>
         </section>
     );

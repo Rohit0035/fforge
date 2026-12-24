@@ -34,114 +34,84 @@ import {
 
 const industries = [
   {
-    name: "Technology & Software",
+    name: "IT Services & Consulting",
     icon: FaLaptopCode,
-    path: "/industries/technology-software/",
+    path: "/industries/it-services-consulting/",
   },
   {
-    name: "IT & IT-Enabled Services (ITeS)",
+    name: "FinTech",
     icon: FaServer,
-    path: "/industries/it-ites/",
+    path: "/industries/fintech/",
   },
   {
-    name: "Banking, Financial Services & Insurance",
-    icon: FaUniversity,
-    path: "/industries/banking-financial-services-insurance/",
+    name: "MarTech",
+    icon: FaLaptopCode,
+    path: "/industries/martech/",
   },
   {
-    name: "Healthcare & Hospitals",
-    icon: FaHospital,
-    path: "/industries/healthcare-hospitals/",
+    name: "Software & SaaS",
+    icon: FaLaptopCode,
+    path: "/industries/saas-software/",
   },
   {
-    name: "Pharmaceuticals & Life Sciences",
-    icon: FaFlask,
-    path: "/industries/pharmaceuticals-life-sciences/",
-  },
-  {
-    name: "Education & EdTech",
-    icon: FaGraduationCap,
-    path: "/industries/education-edtech/",
-  },
-  {
-    name: "Ecommerce & Retail",
-    icon: FaShoppingCart,
-    path: "/industries/ecommerce-retail/",
-  },
-  {
-    name: "Manufacturing & Industrial",
+    name: "Industrial Manufacturing",
     icon: FaIndustry,
-    path: "/industries/manufacturing-industrial/",
+    path: "/industries/industrial-manufacturing/",
   },
   {
-    name: "Real Estate & Construction",
+    name: "Engineering & EPC",
     icon: FaBuilding,
-    path: "/industries/real-estate-construction/",
+    path: "/industries/engineering-epc/",
   },
   {
-    name: "Automotive & Mobility",
-    icon: FaCar,
-    path: "/industries/automotive-mobility/",
+    name: "Industrial Automation",
+    icon: FaServer,
+    path: "/industries/industrial-automation/",
   },
   {
-    name: "Travel, Tourism & Hospitality",
-    icon: FaPlane,
-    path: "/industries/travel-tourism-hospitality/",
+    name: "Machinery & Equipment",
+    icon: FaIndustry,
+    path: "/industries/machinery-equipment/",
   },
   {
-    name: "Food & Beverage",
-    icon: FaUtensils,
-    path: "/industries/food-beverage/",
+    name: "Banking & Financial Services",
+    icon: FaUniversity,
+    path: "/industries/banking-financial-services/",
+  },
+  {
+    name: "Insurance",
+    icon: FaUniversity,
+    path: "/industries/insurance/",
+  },
+  {
+    name: "Healthcare & Life Sciences",
+    icon: FaHospital,
+    path: "/industries/healthcare-life-sciences/",
+  },
+  {
+    name: "Pharmaceuticals",
+    icon: FaFlask,
+    path: "/industries/pharmaceuticals/",
+  },
+  {
+    name: "Ecommerce & Digital Commerce",
+    icon: FaShoppingCart,
+    path: "/industries/ecommerce/",
+  },
+  {
+    name: "Retail & Consumer Brands",
+    icon: FaShoppingCart,
+    path: "/industries/retail-consumer-brands/",
+  },
+  {
+    name: "Real Estate & Property",
+    icon: FaBuilding,
+    path: "/industries/real-estate/",
   },
   {
     name: "Logistics & Supply Chain",
     icon: FaTruck,
     path: "/industries/logistics-supply-chain/",
-  },
-  {
-    name: "Professional & Consulting Services",
-    icon: FaBriefcase,
-    path: "/industries/professional-consulting-services/",
-  },
-  {
-    name: "Media, Entertainment & Publishing",
-    icon: FaFilm,
-    path: "/industries/media-entertainment-publishing/",
-  },
-  {
-    name: "Telecommunications",
-    icon: FaNetworkWired,
-    path: "/industries/telecommunications/",
-  },
-  {
-    name: "Energy & Utilities",
-    icon: FaBolt,
-    path: "/industries/energy-utilities/",
-  },
-  {
-    name: "Fashion, Beauty & Lifestyle",
-    icon: FaGem,
-    path: "/industries/fashion-beauty-lifestyle/",
-  },
-  {
-    name: "Agriculture & Agritech",
-    icon: FaSeedling,
-    path: "/industries/agriculture-agritech/",
-  },
-  {
-    name: "Startups & Emerging Businesses",
-    icon: FaRocket,
-    path: "/industries/startups-emerging-businesses/",
-  },
-  {
-    name: "Legal & Compliance Services",
-    icon: FaBalanceScale,
-    path: "/industries/legal-compliance-services/",
-  },
-  {
-    name: "Non-Profit & Social Enterprises",
-    icon: FaHandHoldingHeart,
-    path: "/industries/non-profit-social-enterprises/",
   },
 ];
 
