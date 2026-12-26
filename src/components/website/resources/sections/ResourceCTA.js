@@ -27,17 +27,16 @@ const ResourceCTA = ({ data }) => {
                             </p>
                         </Col>
 
-                        {/* <Col lg="4" className="text-lg-end">
-                            <Button
-                                tag={Link}
+                        <Col lg="4" className="">
+                            <Link
                                 href={data.buttonLink || "/contact/"}
                                 color="warning"
                                 className="btn btn-primary"
                             >
                                 {data.buttonText || "Talk to Our Team"}
                                 <FaArrowRight className="ms-2" />
-                            </Button>
-                        </Col> */}
+                            </Link>
+                        </Col>
                     </Row>
                 </div>
             </Container>

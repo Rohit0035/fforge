@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
 
@@ -181,14 +183,13 @@ const ResourcePageLayout = ({ resource }) => {
                             </Col>
 
                             <Col lg="4" className="">
-                                <Button
-                                    tag={Link}
+                                <Link
                                     href={resource.cta.buttonLink}
                                     color="primary"
                                 >
                                     {resource.cta.buttonText}
                                     <FaArrowRight className="ms-2" />
-                                </Button>
+                                </Link>
                             </Col>
 
                         </Row>

@@ -59,7 +59,7 @@ const ResourcesListing = () => {
 
                             <div className="mt-auto">
                                 <Link
-                                    href={`/resources/${resource.slug}/`}
+                                    href={`resources/${resource.slug}/`}
                                     className="p-0 text-decoration-none fw-bold text-dark"
                                 >
                                     Read More
