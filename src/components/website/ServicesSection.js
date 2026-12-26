@@ -1,13 +1,6 @@
+import Link from "next/link";
 
-import React from "react";
-import {
-    Container,
-    Row,
-    Col,
-    Card,
-    CardBody,
-    Button,
-} from "reactstrap";
+import { Container, Row, Col, Card, CardBody, Button } from "reactstrap";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Autoplay } from "swiper/modules";
@@ -27,116 +20,29 @@ import {
     FaCogs,
 } from "react-icons/fa";
 
+import { servicesData } from "@/data/servicesData";
+
 import "swiper/css";
 import "swiper/css/navigation";
 
+const defaultIcons = [
+    <FaBullseye size={22} />,
+    <FaLaptopCode size={22}/>,
+    <FaSearch size={22} />,
+    <FaRobot size={22}/>,
+    <FaCogs size={22} />,
+    <FaUsers size={22} />,
+    <FaChartLine  size={22}/>,
+    <FaHandshake size={22} />,
+    <FaShoppingCart size={22} />,
+    <FaBoxOpen size={22} />,
+    <FaBuilding size={22} />,
+];
+
 const ServicesSection = () => {
-
-    const services = [
-        {
-            id: "01",
-            title: "Marketing Strategy & Go-to-Market",
-            description:
-                "Build winning marketing strategies and launch plans that connect your brand with the right audience.",
-            icon: <FaBullseye />,
-            path: "/services/marketing-strategy-go-to-market/",
-            color: "#0876c9",
-        },
-        {
-            id: "02",
-            title: "Website Development & Digital Experience",
-            description:
-                "Create high-performing websites and engaging digital experiences designed to convert visitors into customers.",
-            icon: <FaLaptopCode />,
-            path: "/services/website-development-digital-experience/",
-            color: "#0876C9",
-        },
-        {
-            id: "03",
-            title: "Search Engine Optimization (SEO)",
-            description:
-                "Improve search rankings, attract qualified organic traffic, and build sustainable online visibility.",
-            icon: <FaSearch />,
-            path: "/services/search-engine-optimization/",
-            color: "#0876c9",
-        },
-        {
-            id: "04",
-            title: "AI Search Visibility & GEO",
-            description:
-                "Position your brand across AI-powered search experiences and generative engine results.",
-            icon: <FaRobot />,
-            path: "/services/ai-search-visibility-geo/",
-            color: "#0876C9",
-        },
-        {
-            id: "05",
-            title: "Marketing Automation & MarTech",
-            description:
-                "Streamline marketing workflows with smart automation, integrated tools, and data-driven technology.",
-            icon: <FaCogs />,
-            path: "/services/marketing-automation-martech/",
-            color: "#0876c9",
-        },
-        {
-            id: "06",
-            title: "Account-Based Marketing & Sales Intelligence",
-            description:
-                "Reach high-value accounts with targeted campaigns, actionable insights, and aligned sales strategies.",
-            icon: <FaUsers />,
-            path: "/services/account-based-marketing-sales-intelligence/",
-            color: "#0876C9",
-        },
-        {
-            id: "07",
-            title: "Digital & Performance Marketing",
-            description:
-                "Drive measurable results through strategic digital campaigns, paid media, and performance optimization.",
-            icon: <FaChartLine />,
-            path: "/services/digital-performance-marketing/",
-            color: "#0876c9",
-        },
-        {
-            id: "08",
-            title: "Demand Generation & Revenue Growth",
-            description:
-                "Generate quality leads, accelerate sales pipelines, and turn marketing efforts into revenue growth.",
-            icon: <FaHandshake />,
-            path: "/services/demand-generation-revenue-growth/",
-            color: "#0876C9",
-        },
-        {
-            id: "09",
-            title: "Ecommerce & Digital Commerce Growth",
-            description:
-                "Scale online stores with better shopping experiences, conversion strategies, and digital commerce solutions.",
-            icon: <FaShoppingCart />,
-            path: "/services/ecommerce-digital-commerce-growth/",
-            color: "#0876c9",
-        },
-        {
-            id: "10",
-            title: "Product & Service Marketing",
-            description:
-                "Build compelling product positioning and messaging that communicates value and inspires customer action.",
-            icon: <FaBoxOpen />,
-            path: "/services/product-service-marketing/",
-            color: "#0876C9",
-        },
-        {
-            id: "11",
-            title: "Business Growth & Expansion Consulting",
-            description:
-                "Identify new opportunities, strengthen business strategy, and build a roadmap for sustainable expansion.",
-            icon: <FaBuilding />,
-            path: "/services/business-growth-expansion-consulting/",
-            color: "#0876c9",
-        },
-    ];
-
     return (
         <section className="py-5 bg-light">
-            <Container className="">
+            <Container>
 
                 {/* Section Heading */}
                 <Row className="align-items-end mb-3">
@@ -144,22 +50,20 @@ const ServicesSection = () => {
 
                         <div className="d-inline-flex align-items-center gap-2 bg-white rounded-pill px-3 py-1 mb-2">
                             <span className="text-warning">✦</span>
+
                             <small className="fw-bold text-uppercase text-brand-gradient">
                                 What We Do
                             </small>
                         </div>
 
-                        <h2
-                            className="fw-bold mb-2"
-                           
-                        >
-                            Solutions That       
-                            <span  className="text-st ms-2">
+                        <h2 className="fw-bold mb-2">
+                            Solutions That
+                            <span className="text-st ms-2">
                                 Forge Growth
                             </span>
                         </h2>
 
-                        <p className="text-secondary mb-0 ">
+                        <p className="text-secondary mb-0">
                             From strategy and technology to marketing and expansion,
                             we bring everything together to engineer measurable
                             business success.
@@ -202,86 +106,81 @@ const ServicesSection = () => {
                     className="mt-4"
                 >
 
-                    {services.map((service) => (
-                        <SwiperSlide
-                            key={service.id}
-                            className="h-auto"
-                        >
-                            <Card className="h-100 border-0 rounded-4 shadow-sm overflow-hidden">
+                    {servicesData.map((service, index) => {
+                        const icon = defaultIcons[index % defaultIcons.length];
 
-                                <CardBody className="p-4 d-flex flex-column">
+                        return (
+                            <SwiperSlide
+                                key={service.slug}
+                                className="h-auto"
+                            >
+                                <Card className="h-100 border-0 rounded-4 shadow-sm overflow-hidden">
 
-                                    {/* Icon & Number */}
-                                    <div className="d-flex justify-content-between align-items-center mb-4">
+                                    <CardBody className="p-4 d-flex flex-column">
 
-                                        <div
-                                            className="rounded-3 d-flex align-items-center justify-content-center"
-                                            style={{
-                                                width: "55px",
-                                                height: "55px",
-                                                backgroundColor: `${service.color}15`,
-                                                color: service.color,
-                                                fontSize: "23px",
-                                            }}
-                                        >
-                                            {service.icon}
+                                        {/* Icon & Number */}
+                                        <div className="d-flex justify-content-between align-items-center mb-4">
+
+                                            <div
+                                                className="rounded-3 bg-brand-gradient text-white d-flex align-items-center justify-content-center"
+                                                style={{
+                                                    width: "55px",
+                                                    height: "55px",
+                                                  
+                                                }}
+                                            >
+                                                {icon}
+                                            </div>
+
+                                            <span
+                                                className="fw-bold"
+                                                style={{
+                                                    fontSize: "30px",
+                                                    color: "#E9EDF2",
+                                                }}
+                                            >
+                                                {String(index + 1).padStart(2, "0")}
+                                            </span>
+
                                         </div>
 
-                                        <span
-                                            className="fw-bold"
-                                            style={{
-                                                fontSize: "30px",
-                                                color: "#E9EDF2",
-                                            }}
+                                        {/* Service Title */}
+                                        <h5
+                                            className="fw-bold mb-3"
                                         >
-                                            {service.id}
-                                        </span>
+                                            {service.name}
+                                        </h5>
 
-                                    </div>
-
-                                    {/* Service Title */}
-                                    <h4
-                                        className="fw-bold mb-3"
-                                        style={{
-                                            color: "#09234B",
-                                            minHeight: "58px",
-                                            fontSize: "19px",
-                                        }}
-                                    >
-                                        {service.title}
-                                    </h4>
-
-                                    {/* Description */}
-                                    <p
-                                        className="text-secondary mb-4"
-                                        style={{
-                                            lineHeight: "1.7",
-                                            minHeight: "82px",
-                                        }}
-                                    >
-                                        {service.description}
-                                    </p>
-
-                                    {/* Know More */}
-                                    <div className="mt-auto">
-                                        <Button
-                                            href={service.path}
-                                            color="link"
-                                            className="p-0 text-decoration-none fw-bold"
-                                            style={{ color: "#09234B" }}
+                                        {/* Description */}
+                                        <p
+                                            className="text-secondary mb-2 small"
                                         >
-                                            Know More
-                                            <FaArrowRight
-                                                className="ms-2"
-                                                style={{ color: "#0876c9" }}
-                                            />
-                                        </Button>
-                                    </div>
+                                            {service.hero.description}
+                                        </p>
 
-                                </CardBody>
-                            </Card>
-                        </SwiperSlide>
-                    ))}
+                                        {/* Know More */}
+                                        <div className="mt-auto">
+                                            <Button
+                                                tag={Link}
+                                                href={`/services/${service.slug}/`}
+                                                color="link"
+                                                className="p-0 text-decoration-none fw-bold"
+                                                style={{ color: "#09234B" }}
+                                            >
+                                                Know More
+
+                                                <FaArrowRight
+                                                    className="ms-2"
+                                                    style={{ color: "#0876c9" }}
+                                                />
+                                            </Button>
+                                        </div>
+
+                                    </CardBody>
+                                </Card>
+                            </SwiperSlide>
+                        );
+                    })}
 
                 </Swiper>
 

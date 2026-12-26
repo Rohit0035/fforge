@@ -1,21 +1,18 @@
 
-"use client";
-
 import React from "react";
-import Link from "next/link";
 import Image from "next/image";
+
 import { Container, Row, Col } from "reactstrap";
 import {
-    FaArrowRight,
     FaBullseye,
     FaRocket,
     FaChartBar,
 } from "react-icons/fa";
 
 const defaultIcons = [
-    FaBullseye,
-    FaRocket,
-    FaChartBar,
+    <FaBullseye />,
+    <FaRocket />,
+    <FaChartBar />,
 ];
 
 const ServiceSolutions = ({
@@ -31,14 +28,14 @@ const ServiceSolutions = ({
             <Container className="py-lg-4">
 
                 {/* Section Heading */}
-                <Row className="mb-4">
+                <Row className="mb-2">
                     <Col lg="8" data-aos="zoom-in">
 
                         <span className="text-brand-gradient small fw-bold text-uppercase">
                             {label}
                         </span>
 
-                        <h2 className="fw-bold mt-3">
+                        <h2 className="fw-bold mt-2">
                             {title}
                         </h2>
 
@@ -52,12 +49,10 @@ const ServiceSolutions = ({
                 {/* Solutions + Image */}
                 <Row className="align-items-center g-3">
 
-
-
-                    {/* Right Image - 5 Columns */}
+                    {/* Left Image */}
                     <Col lg="5" data-aos="zoom-in">
                         {image && (
-                            <div className="position-relative rounded-4 overflow-hidden ">
+                            <div className="position-relative rounded-4 overflow-hidden">
                                 <Image
                                     src={image}
                                     alt={imageAlt}
@@ -74,7 +69,7 @@ const ServiceSolutions = ({
                         )}
                     </Col>
 
-                    {/* Left Solutions - 7 Columns */}
+                    {/* Right Solutions */}
                     <Col lg="7">
                         <div className="d-flex flex-column gap-3">
 
@@ -90,16 +85,14 @@ const ServiceSolutions = ({
                                         data-aos="fade-up"
                                     >
                                         <div className="d-flex">
+
                                             <div className="me-3">
-                                                <div className=" bg-brand-gradient  rounded-3 p-3 d-inline-flex ">
-                                                    <Icon
-                                                        size={23}
-                                                        className="text-white"
-                                                    />
+                                                <div className="bg-brand-gradient rounded-3 p-3 d-inline-flex">
+                                                    {Icon}
                                                 </div>
                                             </div>
 
-                                            <div className="">
+                                            <div>
                                                 <h5 className="fw-bold mb-2">
                                                     {solution.title}
                                                 </h5>
@@ -108,8 +101,8 @@ const ServiceSolutions = ({
                                                     {solution.description}
                                                 </p>
                                             </div>
-                                        </div>
 
+                                        </div>
                                     </div>
                                 );
                             })}
@@ -125,4 +118,3 @@ const ServiceSolutions = ({
 };
 
 export default ServiceSolutions;
-

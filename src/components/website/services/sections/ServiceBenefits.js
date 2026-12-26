@@ -1,6 +1,4 @@
 
-"use client";
-
 import React from "react";
 import { Container, Row, Col } from "reactstrap";
 import { FaCheckCircle } from "react-icons/fa";
@@ -22,7 +20,7 @@ const ServiceBenefits = ({
                         className="mx-auto text-center"
                         data-aos="zoom-in"
                     >
-                        <span className="text-st fw-bold text-uppercase">
+                        <span className="text-brand-gradient fw-bold text-uppercase">
                             {label}
                         </span>
 
@@ -47,9 +45,8 @@ const ServiceBenefits = ({
                             key={index}
                             data-aos="zoom-in"
                         >
-                            <div
-                                className="h-100 p-3 rounded-4 text-center shadow-lg"
-                            >
+                            <div className="h-100 p-3 rounded-4 text-center shadow-lg">
+
                                 <FaCheckCircle
                                     className="text-st mb-3"
                                     size={28}
@@ -62,6 +59,7 @@ const ServiceBenefits = ({
                                 <p className="text-white small mb-0">
                                     {benefit.description}
                                 </p>
+
                             </div>
                         </Col>
                     ))}

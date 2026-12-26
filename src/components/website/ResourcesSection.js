@@ -180,7 +180,7 @@ const ResourcesSection = () => {
                       </div>
 
                       {/* Category */}
-                      <div className="d-flex align-items-center gap-2 mb-3">
+                      <div className="d-flex align-items-center gap-2 mb-2">
                         <span className="text-primary">
                           <Icon />
                         </span>
@@ -191,12 +191,12 @@ const ResourcesSection = () => {
                       </div>
 
                       {/* Title */}
-                      <h5 className="fw-bold text-dark mb-3">
+                      <h5 className="fw-bold text-dark mb-1">
                         {item.title}
                       </h5>
 
                       {/* Description */}
-                      <p className="text-secondary small mb-4">
+                      <p className="text-secondary small mb-1">
                         {item.description}
                       </p>
 
