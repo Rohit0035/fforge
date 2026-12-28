@@ -209,64 +209,64 @@ const menuData = [
     //     ],
     // },
 
-    // {
-    //   name: "Industries",
-    //   path: "/industries/",
-    //   submenu: [
-    //     {
-    //       title: "Technology & IT",
-    //       items: [
-    //         { label: "IT Services & Consulting", path: "/industries/it-services-consulting/" },
-    //         { label: "FinTech", path: "/industries/fintech/" },
-    //         { label: "MarTech", path: "/industries/martech/" },
-    //         { label: "Software & SaaS", path: "/industries/saas-software/" },
-    //         // { label: "AI & Emerging Technology", path: "/industries/ai-emerging-technology/" },
+    {
+      name: "Industries",
+      path: "/industries/",
+      submenu: [
+        {
+          title: "Technology & IT",
+          items: [
+            { label: "IT Services & Consulting", path: "/industries/it-services-consulting/" },
+            { label: "FinTech", path: "/industries/fintech/" },
+            { label: "MarTech", path: "/industries/martech/" },
+            { label: "Software & SaaS", path: "/industries/saas-software/" },
+            // { label: "AI & Emerging Technology", path: "/industries/ai-emerging-technology/" },
 
-    //         // { label: "HealthTech", path: "/industries/healthtech/" },
-    //         // { label: "EdTech", path: "/industries/edtech/" },
-    //         // { label: "Cybersecurity", path: "/industries/cybersecurity/" },
-    //         // { label: "Cloud Services", path: "/industries/cloud-services/" },
-    //       ],
-    //     },
-    //     {
-    //       title: "Manufacturing & Engineering",
-    //       items: [
-    //         { label: "Industrial Manufacturing", path: "/industries/industrial-manufacturing/" },
-    //         { label: "Engineering & EPC", path: "/industries/engineering-epc/" },
-    //         { label: "Industrial Automation", path: "/industries/industrial-automation/" },
-    //         { label: "Machinery & Equipment", path: "/industries/machinery-equipment/" },
-    //         // { label: "Electronics Manufacturing", path: "/industries/electronics-manufacturing/" },
-    //         // { label: "Automotive & Mobility", path: "/industries/automotive-mobility/" },
-    //         // { label: "Construction & Infrastructure", path: "/industries/construction-infrastructure/" },
-    //         // { label: "Energy & Utilities", path: "/industries/energy-utilities/" },
-    //       ],
-    //     },
-    //     {
-    //       title: "Finance, Healthcare & Education",
-    //       items: [
-    //         { label: "Banking & Financial Services", path: "/industries/banking-financial-services/" },
-    //         { label: "Insurance", path: "/industries/insurance/" },
-    //         { label: "Healthcare & Life Sciences", path: "/industries/healthcare-life-sciences/" },
-    //         { label: "Pharmaceuticals", path: "/industries/pharmaceuticals/" },
-    //         // { label: "Medical Devices", path: "/industries/medical-devices/" },
-    //         // { label: "Education & EdTech", path: "/industries/education-edtech/" },
-    //         // { label: "Professional Training", path: "/industries/professional-training/" },
-    //       ],
-    //     },
-    //     {
-    //       title: "Commerce & Business",
-    //       items: [
-    //         { label: "Ecommerce & Digital Commerce", path: "/industries/ecommerce/" },
-    //         { label: "Retail & Consumer Brands", path: "/industries/retail-consumer-brands/" },
-    //         { label: "Real Estate & Property", path: "/industries/real-estate/" },
-    //         { label: "Logistics & Supply Chain", path: "/industries/logistics-supply-chain/" },
-    //         // { label: "Travel & Hospitality", path: "/industries/travel-hospitality/" },
-    //         // { label: "Food, Beverage & Agriculture", path: "/industries/food-beverage-agriculture/" },
-    //         // { label: "Professional & Business Services", path: "/industries/professional-business-services/" },
-    //       ],
-    //     },
-    //   ],
-    // },
+            // { label: "HealthTech", path: "/industries/healthtech/" },
+            // { label: "EdTech", path: "/industries/edtech/" },
+            // { label: "Cybersecurity", path: "/industries/cybersecurity/" },
+            // { label: "Cloud Services", path: "/industries/cloud-services/" },
+          ],
+        },
+        {
+          title: "Manufacturing & Engineering",
+          items: [
+            { label: "Industrial Manufacturing", path: "/industries/industrial-manufacturing/" },
+            { label: "Engineering & EPC", path: "/industries/engineering-epc/" },
+            { label: "Industrial Automation", path: "/industries/industrial-automation/" },
+            { label: "Machinery & Equipment", path: "/industries/machinery-equipment/" },
+            // { label: "Electronics Manufacturing", path: "/industries/electronics-manufacturing/" },
+            // { label: "Automotive & Mobility", path: "/industries/automotive-mobility/" },
+            // { label: "Construction & Infrastructure", path: "/industries/construction-infrastructure/" },
+            // { label: "Energy & Utilities", path: "/industries/energy-utilities/" },
+          ],
+        },
+        {
+          title: "Finance, Healthcare & Education",
+          items: [
+            { label: "Banking & Financial Services", path: "/industries/banking-financial-services/" },
+            { label: "Insurance", path: "/industries/insurance/" },
+            { label: "Healthcare & Life Sciences", path: "/industries/healthcare-life-sciences/" },
+            { label: "Pharmaceuticals", path: "/industries/pharmaceuticals/" },
+            // { label: "Medical Devices", path: "/industries/medical-devices/" },
+            // { label: "Education & EdTech", path: "/industries/education-edtech/" },
+            // { label: "Professional Training", path: "/industries/professional-training/" },
+          ],
+        },
+        {
+          title: "Commerce & Business",
+          items: [
+            { label: "Ecommerce & Digital Commerce", path: "/industries/ecommerce/" },
+            { label: "Retail & Consumer Brands", path: "/industries/retail-consumer-brands/" },
+            { label: "Real Estate & Property", path: "/industries/real-estate/" },
+            { label: "Logistics & Supply Chain", path: "/industries/logistics-supply-chain/" },
+            // { label: "Travel & Hospitality", path: "/industries/travel-hospitality/" },
+            // { label: "Food, Beverage & Agriculture", path: "/industries/food-beverage-agriculture/" },
+            // { label: "Professional & Business Services", path: "/industries/professional-business-services/" },
+          ],
+        },
+      ],
+    },
 
     // {
     //   name: "Solutions",
