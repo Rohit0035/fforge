@@ -256,7 +256,7 @@ export default function MainNavbar() {
                   </Button>
                 </InputGroup> */}
 
-                <Link href="get-a-quote" className="btn btn-primary px-2" style={{ width: "150px" }}>
+                <Link href="/contact" className="btn btn-primary px-2" style={{ width: "150px" }}>
                   Get a Quote
                 </Link>
                 {/* <UncontrolledDropdown>

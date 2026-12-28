@@ -9,9 +9,9 @@ const ResourceHero = ({ data }) => {
         <section className="py-5 bg-light">
             <Container>
                 <div className="mb-4">
-                    <Link href="/" className="text-decoration-none text-secondary">
+                    {/* <Link href="/" className="text-decoration-none text-secondary">
                         Home
-                    </Link>
+                    </Link> */}
                     <span className="mx-2">/</span>
                     <Link href="/resources/" className="text-decoration-none text-secondary">
                         Resources

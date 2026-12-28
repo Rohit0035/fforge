@@ -24,7 +24,6 @@ import {
   FaArrowRight,
 } from "react-icons/fa6";
 
-import LogoLight from "@/assets/images/foot-logo.jpg";
 import StickyButtons from "./StickyButtons";
 import logo from "@/assets/images/logo-sm.png"
 

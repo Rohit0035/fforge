@@ -27,30 +27,30 @@ const ResourcePageLayout = ({ resource }) => {
                     <Row className="align-items-center g-4">
 
                         <Col lg="7">
-                            <div className="mb-3">
+                            <div className="mb-1">
                                 <Link
                                     href="/resources/"
-                                    className="text-decoration-none text-secondary"
+                                    className="text-decoration-none text-secondary small"
                                 >
                                     Resources
                                 </Link>
 
                                 <span className="mx-2 text-secondary">/</span>
 
-                                <span className="text-st fw-semibold">
+                                <span className=" fw-semibold small">
                                     {resource.category}
                                 </span>
                             </div>
 
-                            <span className="text-st fw-bold text-uppercase">
+                            <span className="text-brand-gradient fw-bold text-uppercase small">
                                 {resource.hero.label}
                             </span>
 
-                            <h1 className="display-5 fw-bold mt-3">
+                            <h2 className="fw-bold mt-2">
                                 {resource.hero.title}
-                            </h1>
+                            </h2>
 
-                            <p className="text-secondary fs-5">
+                            <p className="text-secondary">
                                 {resource.hero.description}
                             </p>
 
@@ -87,15 +87,15 @@ const ResourcePageLayout = ({ resource }) => {
                 <Container>
                     <Row>
                         <Col lg="9" className="mx-auto">
-                            <span className="text-st fw-bold text-uppercase">
+                            <span className="text-brand-gradient fw-bold text-uppercase">
                                 {resource.category}
                             </span>
 
-                            <h2 className="fw-bold mt-3">
+                            <h2 className="fw-bold mt-2">
                                 {resource.introduction.title}
                             </h2>
 
-                            <p className="text-secondary fs-5 mb-0">
+                            <p className="text-secondary  mb-0">
                                 {resource.introduction.description}
                             </p>
                         </Col>
@@ -113,11 +113,11 @@ const ResourcePageLayout = ({ resource }) => {
                         <Row className="align-items-center">
                             <Col lg="9" className="mx-auto">
 
-                                <span className="text-st fw-bold">
+                                <span className="text-brand-gradient fw-bold">
                                     {String(index + 1).padStart(2, "0")}
                                 </span>
 
-                                <h2 className="fw-bold mt-2 mb-3">
+                                <h2 className="fw-bold mt-2 mb-2">
                                     {section.title}
                                 </h2>
 
@@ -151,11 +151,11 @@ const ResourcePageLayout = ({ resource }) => {
                 <Container>
                     <Row>
                         <Col lg="9" className="mx-auto">
-                            <h2 className="fw-bold mb-3">
+                            <h2 className="fw-bold mb-2">
                                 {resource.conclusion.title}
                             </h2>
 
-                            <p className="text-secondary fs-5 mb-0">
+                            <p className="text-secondary mb-0">
                                 {resource.conclusion.description}
                             </p>
                         </Col>
@@ -182,10 +182,10 @@ const ResourcePageLayout = ({ resource }) => {
                                 </p>
                             </Col>
 
-                            <Col lg="4" className="">
+                            <Col lg="4" className="text-end">
                                 <Link
                                     href={resource.cta.buttonLink}
-                                    color="primary"
+                                    className="btn btn-primary"
                                 >
                                     {resource.cta.buttonText}
                                     <FaArrowRight className="ms-2" />
